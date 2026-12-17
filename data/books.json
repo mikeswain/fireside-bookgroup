@@ -926,6 +926,13 @@
     "year": 2027
   },
   {
+    "id": "b69c702098b0",
+    "proposer": "Steve",
+    "meetingDate": "2027-05-18T07:30:00.000Z",
+    "month": 5,
+    "year": 2027
+  },
+  {
     "id": "06a0abb91f5c",
     "proposer": "Jenny",
     "meetingDate": "2027-06-15T07:30:00.000Z",
