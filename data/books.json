@@ -1461,5 +1461,13 @@
     "proposer": "Jenny",
     "isbn": "9781595586322",
     "coverUrl": "https://covers.openlibrary.org/b/id/12100861-M.jpg"
+  },
+  {
+    "id": "b8a5c045b904",
+    "title": "Sydney Bridge Upside Down",
+    "author": "David Ballantyne",
+    "proposer": "",
+    "isbn": "9781921520020",
+    "coverUrl": "https://covers.openlibrary.org/b/id/13368759-M.jpg"
   }
 ]
